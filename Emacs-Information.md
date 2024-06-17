@@ -1,1 +1,6 @@
-Welcome to the EmacsInformation wiki!
+Emacsを便利に使うためのWiki
+## [[日本語を扱う]]
+## [[基本操作]]
+## [[おすすめパッケージ]]
+## [[歴史]]
+## [[LINK]]
