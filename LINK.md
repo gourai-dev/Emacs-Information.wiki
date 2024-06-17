@@ -1,0 +1,4 @@
+- [The Emacs Editor](https://www.gnu.org/software/emacs/manual/html_node/emacs/index.html)
+- [Emacs JP](https://emacs-jp.github.io/)
+- [るびきち「新生日刊Emacs」](http://emacs.rubikitch.com/)
+  - [http://rubikitch.com/に移転しました](https://rubikitch.hatenadiary.org/)
